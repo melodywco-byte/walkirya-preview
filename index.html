@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Walkirya — Выбор голоса</title>
+  <title>Walkirya — Пилот #1 v3 и выбор озвучки</title>
   <style>
     :root {
       --bg: #0d0f14;
@@ -46,10 +46,15 @@
       color: var(--muted);
     }
     h2 {
-      margin: 28px 0 12px;
+      margin: 26px 0 12px;
       font-size: 17px;
       font-weight: 600;
       color: var(--text);
+    }
+    .divider {
+      margin: 30px 0 6px;
+      border: 0;
+      border-top: 1px solid var(--border);
     }
     .list {
       display: flex;
@@ -62,6 +67,9 @@
       border-radius: 14px;
       padding: 14px 16px;
       transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .card.featured {
+      border-color: rgba(232, 196, 104, 0.45);
     }
     .card.active {
       border-color: var(--gold);
@@ -117,6 +125,10 @@
     .video-card {
       text-align: center;
     }
+    .video-card .card-top,
+    .video-card .voice-desc {
+      text-align: left;
+    }
     .video-wrap {
       display: flex;
       justify-content: center;
@@ -137,12 +149,54 @@
 <body>
   <main class="wrap">
     <header>
-      <h1>Walkirya — Выбор голоса</h1>
-      <p class="subtitle">5 вариантов озвучки (1.0x, без ускорения, -14 LUFS). При запуске нового плеера остальные ставятся на паузу.</p>
+      <h1>Walkirya — Пилот #1 v3</h1>
+      <p class="subtitle">Контрастный комедийный формат: топовая картинка + сухой робо-голос со смешными ударениями. При запуске любого плеера остальные ставятся на паузу.</p>
     </header>
 
-    <section aria-label="Варианты голоса">
-      <h2>5 вариантов голоса</h2>
+    <section aria-label="Пилот #1 v3">
+      <h2>Пилот #1 v3 — Комедийный робо-голос (~87% реальный геймплей, без тряски)</h2>
+      <article class="card video-card featured">
+        <div class="card-top">
+          <div class="voice-title"><span class="voice-num">NEW</span> Пилот #1 v3 (Комедия)</div>
+          <div class="voice-meta">1080×1920 · 60 fps · 36.6 сек · -14.9 LUFS</div>
+        </div>
+        <p class="voice-desc">Свежие 60 FPS сцены (заточка, Гиран, мобы в Execution Grounds, +16 клинок), всего 4.6 сек коротких AI-вставок без тряски.</p>
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/9d176cd08cd49687049a6c06"></video>
+        </div>
+        <div class="card-foot">
+          <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/9d176cd08cd49687049a6c06" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
+        </div>
+      </article>
+    </section>
+
+    <section aria-label="Комедийные озвучки для сравнения">
+      <h2>Комедийные озвучки (сравнение тембра)</h2>
+      <div class="list">
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#A</span> RU Nikolay (робо-дедпан, как в v3)</div>
+            <div class="voice-meta">eleven_multilingual_v2 · 1.12x · 36.0 сек</div>
+          </div>
+          <p class="voice-desc">Ровный серьёзный диктор с сухим юмором и комичными ударениями поверх абсурдного текста.</p>
+          <audio controls preload="metadata" src="audio/voice_v3_nikolay_preview.mp3"></audio>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#B</span> EN-акцент (ультра-смешные ударения)</div>
+            <div class="voice-meta">eleven_multilingual_v2 · 1.08x · 38.8 сек</div>
+          </div>
+          <p class="voice-desc">Альтернативный дубль английским голосом на русском — максимальный мем-эффект для комментов.</p>
+          <audio controls preload="metadata" src="audio/voice_v3_en_accent.mp3"></audio>
+        </article>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <section aria-label="Предыдущие 5 серьёзных голосов">
+      <h2>Архив: 5 серьёзных голосов (1.0x, без ускорения)</h2>
       <div class="list">
         <article class="card">
           <div class="card-top">
@@ -207,7 +261,7 @@
     </section>
 
     <section aria-label="Пилот #1 v2">
-      <h2>Пилот #1 v2 (Гибрид — текущий черновик)</h2>
+      <h2>Архив: Пилот #1 v2 (предыдущий гибрид)</h2>
       <article class="card video-card">
         <div class="video-wrap">
           <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/3055c75c42b5d43ef3cef981"></video>

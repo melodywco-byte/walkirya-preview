@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>Walkirya — Пилот #1 v3 и выбор озвучки</title>
+  <title>Walkirya — Витрина продакшена (6 новых роликов + пилоты)</title>
   <style>
     :root {
       --bg: #0d0f14;
@@ -14,25 +14,18 @@
       --text: #eef1f7;
       --muted: #98a2b3;
     }
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 20px 14px 48px;
+      padding: 20px 14px 56px;
       background: var(--bg);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       line-height: 1.45;
       -webkit-font-smoothing: antialiased;
     }
-    .wrap {
-      max-width: 680px;
-      margin: 0 auto;
-    }
-    header {
-      margin-bottom: 20px;
-    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header { margin-bottom: 20px; }
     h1 {
       margin: 0 0 6px;
       font-size: 24px;
@@ -40,27 +33,10 @@
       color: var(--gold);
       letter-spacing: -0.01em;
     }
-    .subtitle {
-      margin: 0;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    h2 {
-      margin: 26px 0 12px;
-      font-size: 17px;
-      font-weight: 600;
-      color: var(--text);
-    }
-    .divider {
-      margin: 30px 0 6px;
-      border: 0;
-      border-top: 1px solid var(--border);
-    }
-    .list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
+    .subtitle { margin: 0; font-size: 14px; color: var(--muted); }
+    h2 { margin: 28px 0 12px; font-size: 18px; font-weight: 700; color: var(--gold); }
+    .divider { margin: 32px 0 8px; border: 0; border-top: 1px solid var(--border); }
+    .list { display: flex; flex-direction: column; gap: 14px; }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -68,208 +44,228 @@
       padding: 14px 16px;
       transition: border-color 0.18s ease, box-shadow 0.18s ease;
     }
-    .card.featured {
-      border-color: rgba(232, 196, 104, 0.45);
-    }
-    .card.active {
-      border-color: var(--gold);
-      box-shadow: 0 0 0 1px rgba(232, 196, 104, 0.25);
-    }
-    .card-top {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 4px;
-    }
-    .voice-title {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--text);
-    }
-    .voice-num {
-      color: var(--gold);
-      margin-right: 4px;
-    }
-    .voice-meta {
-      font-size: 12px;
-      color: var(--muted);
-      white-space: nowrap;
-    }
-    .voice-desc {
-      margin: 0 0 12px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    audio {
-      width: 100%;
-      height: 44px;
-      display: block;
-      color-scheme: dark;
-    }
-    .card-foot {
-      margin-top: 10px;
-      display: flex;
-      justify-content: flex-end;
-    }
-    .ext-link {
-      font-size: 13px;
-      color: var(--gold);
-      text-decoration: none;
-      padding: 4px 2px;
-    }
-    .ext-link:hover,
-    .ext-link:focus-visible {
-      text-decoration: underline;
-    }
-    .video-card {
-      text-align: center;
-    }
-    .video-card .card-top,
-    .video-card .voice-desc {
-      text-align: left;
-    }
-    .video-wrap {
-      display: flex;
-      justify-content: center;
-      margin: 10px 0 12px;
-    }
-    video {
-      max-height: 70vh;
-      width: auto;
-      max-width: 100%;
-      border-radius: 12px;
-      background: #000;
-    }
-    .video-card .card-foot {
-      justify-content: center;
-    }
+    .card.featured { border-color: rgba(232, 196, 104, 0.45); }
+    .card.active { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(232, 196, 104, 0.25); }
+    .card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 4px; flex-wrap: wrap; }
+    .voice-title { font-size: 16px; font-weight: 700; color: var(--text); }
+    .voice-num { color: var(--gold); margin-right: 4px; }
+    .voice-meta { font-size: 12px; color: var(--muted); }
+    .voice-desc { margin: 0 0 12px; font-size: 13px; color: var(--muted); }
+    audio { width: 100%; height: 44px; display: block; color-scheme: dark; }
+    .card-foot { margin-top: 10px; display: flex; justify-content: flex-end; }
+    .ext-link { font-size: 13px; color: var(--gold); text-decoration: none; padding: 4px 2px; }
+    .ext-link:hover, .ext-link:focus-visible { text-decoration: underline; }
+    .video-card { text-align: center; }
+    .video-card .card-top, .video-card .voice-desc { text-align: left; }
+    .video-wrap { display: flex; justify-content: center; margin: 10px 0 12px; }
+    video { max-height: 70vh; width: auto; max-width: 100%; border-radius: 12px; background: #000; }
+    .video-card .card-foot { justify-content: center; }
   </style>
 </head>
 <body>
   <main class="wrap">
     <header>
-      <h1>Walkirya — Пилот #1 v3</h1>
-      <p class="subtitle">Контрастный комедийный формат: топовая картинка + сухой робо-голос со смешными ударениями. При запуске любого плеера остальные ставятся на паузу.</p>
+      <h1>Walkirya — Продакт-ферма (3 + 3 новых ролика)</h1>
+      <p class="subtitle">Все ролики 1080×1920 @ 60 FPS, без тряски, -14 LUFS, свежие локации и короткие AI-хуки (до 1.7 сек). При запуске нового плеера остальные ставятся на паузу.</p>
     </header>
 
-    <section aria-label="Пилот #1 v3">
-      <h2>Пилот #1 v3 — Комедийный робо-голос (~87% реальный геймплей, без тряски)</h2>
-      <article class="card video-card featured">
-        <div class="card-top">
-          <div class="voice-title"><span class="voice-num">NEW</span> Пилот #1 v3 (Комедия)</div>
-          <div class="voice-meta">1080×1920 · 60 fps · 36.6 сек · -14.9 LUFS</div>
-        </div>
-        <p class="voice-desc">Свежие 60 FPS сцены (заточка, Гиран, мобы в Execution Grounds, +16 клинок), всего 4.6 сек коротких AI-вставок без тряски.</p>
-        <div class="video-wrap">
-          <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/9d176cd08cd49687049a6c06"></video>
-        </div>
-        <div class="card-foot">
-          <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/9d176cd08cd49687049a6c06" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
-        </div>
-      </article>
-    </section>
-
-    <section aria-label="Комедийные озвучки для сравнения">
-      <h2>Комедийные озвучки (сравнение тембра)</h2>
+    <section aria-label="Линейка 1 — Комедия">
+      <h2>Линейка 1 — Комедийный робо-формат (3 новых + Пилот v3)</h2>
       <div class="list">
-        <article class="card">
+        <article class="card video-card featured">
           <div class="card-top">
-            <div class="voice-title"><span class="voice-num">#A</span> RU Nikolay (робо-дедпан, как в v3)</div>
-            <div class="voice-meta">eleven_multilingual_v2 · 1.12x · 36.0 сек</div>
+            <div class="voice-title"><span class="voice-num">К1</span> Игра без игрока: автобой vs Interlude</div>
+            <div class="voice-meta">1080×1920 · 60 fps · 33.43 сек · -15.2 LUFS · 90.7% геймплей</div>
           </div>
-          <p class="voice-desc">Ровный серьёзный диктор с сухим юмором и комичными ударениями поверх абсурдного текста.</p>
-          <audio controls preload="metadata" src="audio/voice_v3_nikolay_preview.mp3"></audio>
+          <p class="voice-desc">Через 2 дня в Гиране 200 ботов и 0 людей | Голос: RU Nikolay (робо-дедпан) | Музыка: 05-dino-island.mp3</p>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/910bc149a1a304305f429e28"></video>
+          </div>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/910bc149a1a304305f429e28" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
+          </div>
         </article>
 
-        <article class="card">
+        <article class="card video-card featured">
           <div class="card-top">
-            <div class="voice-title"><span class="voice-num">#B</span> EN-акцент (ультра-смешные ударения)</div>
-            <div class="voice-meta">eleven_multilingual_v2 · 1.08x · 38.8 сек</div>
+            <div class="voice-title"><span class="voice-num">К2</span> Экономика Гирана: гном против всего клана</div>
+            <div class="voice-meta">1080×1920 · 60 fps · 29.82 сек · -15.0 LUFS · 94.3% геймплей</div>
           </div>
-          <p class="voice-desc">Альтернативный дубль английским голосом на русском — максимальный мем-эффект для комментов.</p>
-          <audio controls preload="metadata" src="audio/voice_v3_en_accent.mp3"></audio>
+          <p class="voice-desc">EN-акцент: скупил соски и поднял цену в 3 раза | Голос: EN-акцент (мем-подача) | Музыка: 06-dwarf-adena.mp3</p>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/e85c63745bce33153272b92e"></video>
+          </div>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/e85c63745bce33153272b92e" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
+          </div>
+        </article>
+
+        <article class="card video-card featured">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">К3</span> «Зайду на 15 минут» — 4 утра в Круме</div>
+            <div class="voice-meta">1080×1920 · 60 fps · 31.05 сек · -14.8 LUFS · 94.5% геймплей</div>
+          </div>
+          <p class="voice-desc">Защита спота в 35 лет и кофе не в комплекте | Голос: RU Nikolay (робо-дедпан) | Музыка: 04-cat-at-rb.mp3</p>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/ad090b53d566b10212039f54"></video>
+          </div>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/ad090b53d566b10212039f54" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
+          </div>
+        </article>
+
+        <article class="card video-card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">v3</span> Пилот #1 v3 — 30 D-пушек (Комедия)</div>
+            <div class="voice-meta">1080×1920 · 60 fps · 36.6 сек · -14.9 LUFS · 87% геймплей</div>
+          </div>
+          <p class="voice-desc">Эталон линейки 1: живая заточка, бег в Гиране, бой в Execution Grounds, 4.6 сек AI-вставок.</p>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/9d176cd08cd49687049a6c06"></video>
+          </div>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/9d176cd08cd49687049a6c06" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
+          </div>
         </article>
       </div>
     </section>
 
     <hr class="divider">
 
-    <section aria-label="Предыдущие 5 серьёзных голосов">
-      <h2>Архив: 5 серьёзных голосов (1.0x, без ускорения)</h2>
+    <section aria-label="Линейка 2 — Краш-тесты и Легенды">
+      <h2>Линейка 2 — Краш-тесты и Легенды Interlude 1:1 (3 новых + Пилот v2)</h2>
       <div class="list">
-        <article class="card">
+        <article class="card video-card featured">
           <div class="card-top">
-            <div class="voice-title"><span class="voice-num">#1</span> RU Artem</div>
-            <div class="voice-meta">eleven_v4 · 20.7 сек</div>
+            <div class="voice-title"><span class="voice-num">Л1</span> Королева Муравьёв: война за кольцо 40 lvl</div>
+            <div class="voice-meta">1080×1920 · 60 fps · 31.12 сек · -14.8 LUFS · 94.5% геймплей</div>
           </div>
-          <p class="voice-desc">Свой парень 30+, разговорный без пафоса</p>
-          <audio controls preload="metadata" src="audio/voice_1.mp3"></audio>
+          <p class="voice-desc">Почему за эпик 40 уровня дерутся топ-кланы | Голос: RU Nikolay (робо-дедпан) | Музыка: 01-giran-night.mp3</p>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/e1f2d2b1cd114bcb62f0486e"></video>
+          </div>
           <div class="card-foot">
-            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/e4fdeafa1e42187f9e78e585" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/e1f2d2b1cd114bcb62f0486e" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card video-card featured">
           <div class="card-top">
-            <div class="voice-title"><span class="voice-num">#2</span> RU Denis</div>
-            <div class="voice-meta">eleven_v4 · 18.9 сек</div>
+            <div class="voice-title"><span class="voice-num">Л2</span> ПК в Interlude 1:1: риск потерять пушку</div>
+            <div class="voice-meta">1080×1920 · 60 fps · 33.9 сек · -14.8 LUFS · 90.9% геймплей</div>
           </div>
-          <p class="voice-desc">Московский акцент, живой рассказчик</p>
-          <audio controls preload="metadata" src="audio/voice_2.mp3"></audio>
+          <p class="voice-desc">Почему каждая драка в Долине Драконов на адреналине | Голос: RU Nikolay (робо-дедпан) | Музыка: 02-siege-siren.mp3</p>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/74284f58199620a3a0b825eb"></video>
+          </div>
           <div class="card-foot">
-            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/cbd7b36638a9066f532891e7" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/74284f58199620a3a0b825eb" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card video-card featured">
           <div class="card-top">
-            <div class="voice-title"><span class="voice-num">#3</span> RU Dmitry</div>
-            <div class="voice-meta">eleven_v4 · 18.9 сек</div>
+            <div class="voice-title"><span class="voice-num">Л3</span> 4 утра у Баюма: 14 этаж Башни Дерзости</div>
+            <div class="voice-meta">1080×1920 · 60 fps · 29.3 сек · -14.2 LUFS · 94.2% геймплей</div>
           </div>
-          <p class="voice-desc">Бодрый молодой блогер под Shorts/Reels</p>
-          <audio controls preload="metadata" src="audio/voice_3.mp3"></audio>
+          <p class="voice-desc">Почему спустя 20 лет это до сих пор цепляет | Голос: RU Nikolay (робо-дедпан) | Музыка: 07-olympiad.mp3</p>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/59c3e34047f90d2b632edd13"></video>
+          </div>
           <div class="card-foot">
-            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/91dd1b6e81e28569ccb1c4e7" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/59c3e34047f90d2b632edd13" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card video-card">
           <div class="card-top">
-            <div class="voice-title"><span class="voice-num">#4</span> RU Alexandr</div>
-            <div class="voice-meta">eleven_v4 · 20.5 сек</div>
+            <div class="voice-title"><span class="voice-num">v2</span> Пилот #1 v2 — 30 D-пушек (Драйв-гибрид)</div>
+            <div class="voice-meta">1080×1920 · 60 fps · 34.0 сек · -14.4 LUFS</div>
           </div>
-          <p class="voice-desc">Глубокий, харизматичный (TV / гейминг)</p>
-          <audio controls preload="metadata" src="audio/voice_4.mp3"></audio>
+          <p class="voice-desc">Предыдущий пилот линейки тестов и драйва.</p>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/3055c75c42b5d43ef3cef981"></video>
+          </div>
           <div class="card-foot">
-            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/22ca892c0cea383cd8cc770d" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <div class="voice-title"><span class="voice-num">#5</span> RU Prince Nur</div>
-            <div class="voice-meta">eleven_v3 · 16.9 сек</div>
-          </div>
-          <p class="voice-desc">Уверенный современный рассказчик</p>
-          <audio controls preload="metadata" src="audio/voice_5.mp3"></audio>
-          <div class="card-foot">
-            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/b118952fe60d74309ccc3bf4" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/3055c75c42b5d43ef3cef981" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
           </div>
         </article>
       </div>
     </section>
 
-    <section aria-label="Пилот #1 v2">
-      <h2>Архив: Пилот #1 v2 (предыдущий гибрид)</h2>
-      <article class="card video-card">
-        <div class="video-wrap">
-          <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/3055c75c42b5d43ef3cef981"></video>
-        </div>
-        <div class="card-foot">
-          <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/3055c75c42b5d43ef3cef981" target="_blank" rel="noopener noreferrer">Открыть видео напрямую</a>
-        </div>
-      </article>
+    <hr class="divider">
+
+    <section aria-label="Архив голосов">
+      <h2>Архив голосов</h2>
+      <div class="list">
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#A</span> RU Nikolay (робо-дедпан)</div>
+            <div class="voice-meta">eleven_multilingual_v2 · 1.12x · 36.0 сек</div>
+          </div>
+          <p class="voice-desc">Сухой диктор с комичными ударениями — базовый голос Линейки 1.</p>
+          <audio controls preload="metadata" src="audio/voice_v3_nikolay_preview.mp3"></audio>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#B</span> EN-акцент (мем-подача)</div>
+            <div class="voice-meta">eleven_multilingual_v2 · 1.08x · 38.8 сек</div>
+          </div>
+          <p class="voice-desc">Английский голос читает по-русски — использован в Ep 03 про гнома.</p>
+          <audio controls preload="metadata" src="audio/voice_v3_en_accent.mp3"></audio>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#1</span> RU Artem</div>
+            <div class="voice-meta">eleven_v4 · 1.0x · 20.7 сек</div>
+          </div>
+          <p class="voice-desc">Свой парень 30+, разговорный без пафоса</p>
+          <audio controls preload="metadata" src="audio/voice_1.mp3"></audio>
+          <div class="card-foot"><a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/e4fdeafa1e42187f9e78e585" target="_blank" rel="noopener noreferrer">Открыть MP4</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#2</span> RU Denis</div>
+            <div class="voice-meta">eleven_v4 · 1.0x · 18.9 сек</div>
+          </div>
+          <p class="voice-desc">Московский акцент, живой рассказчик</p>
+          <audio controls preload="metadata" src="audio/voice_2.mp3"></audio>
+          <div class="card-foot"><a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/cbd7b36638a9066f532891e7" target="_blank" rel="noopener noreferrer">Открыть MP4</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#3</span> RU Dmitry</div>
+            <div class="voice-meta">eleven_v4 · 1.0x · 18.9 сек</div>
+          </div>
+          <p class="voice-desc">Бодрый молодой блогер под Shorts/Reels</p>
+          <audio controls preload="metadata" src="audio/voice_3.mp3"></audio>
+          <div class="card-foot"><a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/91dd1b6e81e28569ccb1c4e7" target="_blank" rel="noopener noreferrer">Открыть MP4</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#4</span> RU Alexandr</div>
+            <div class="voice-meta">eleven_v4 · 1.0x · 20.5 сек</div>
+          </div>
+          <p class="voice-desc">Глубокий, харизматичный (TV / гейминг)</p>
+          <audio controls preload="metadata" src="audio/voice_4.mp3"></audio>
+          <div class="card-foot"><a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/22ca892c0cea383cd8cc770d" target="_blank" rel="noopener noreferrer">Открыть MP4</a></div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#5</span> RU Prince Nur</div>
+            <div class="voice-meta">eleven_v3 · 1.0x · 16.9 сек</div>
+          </div>
+          <p class="voice-desc">Уверенный современный рассказчик</p>
+          <audio controls preload="metadata" src="audio/voice_5.mp3"></audio>
+          <div class="card-foot"><a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/b118952fe60d74309ccc3bf4" target="_blank" rel="noopener noreferrer">Открыть MP4</a></div>
+        </article>
+      </div>
     </section>
   </main>
 
@@ -277,24 +273,18 @@
     (function () {
       const players = Array.from(document.querySelectorAll('audio, video'));
       const cards = Array.from(document.querySelectorAll('.card'));
-
       players.forEach((player) => {
         player.addEventListener('play', () => {
           players.forEach((other) => {
-            if (other !== player && !other.paused) {
-              other.pause();
-            }
+            if (other !== player && !other.paused) other.pause();
           });
           cards.forEach((c) => c.classList.remove('active'));
           const card = player.closest('.card');
           if (card) card.classList.add('active');
         });
-
         const clearIfPaused = () => {
           const card = player.closest('.card');
-          if (card && player.paused) {
-            card.classList.remove('active');
-          }
+          if (card && player.paused) card.classList.remove('active');
         };
         player.addEventListener('pause', clearIfPaused);
         player.addEventListener('ended', clearIfPaused);

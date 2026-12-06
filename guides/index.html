@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Walkirya — Канал гайдов и разборов</title>
+  <style>
+    :root {
+      --bg: #0d0f14;
+      --card: #171b24;
+      --border: #252b38;
+      --gold: #e8c468;
+      --text: #eef1f7;
+      --muted: #98a2b3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 14px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    header { margin-bottom: 20px; }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: -0.01em;
+    }
+    .subtitle { margin: 0; font-size: 14px; color: var(--muted); }
+    .nav-note { margin-top: 8px; font-size: 12px; color: var(--muted); }
+    .nav-note a { color: var(--gold); text-decoration: none; }
+    .nav-note a:hover { text-decoration: underline; }
+    h2 { margin: 26px 0 12px; font-size: 18px; font-weight: 700; color: var(--gold); }
+    .list { display: flex; flex-direction: column; gap: 16px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .card.featured { border-color: rgba(232, 196, 104, 0.45); }
+    .card.active { border-color: var(--gold); box-shadow: 0 0 0 1px rgba(232, 196, 104, 0.25); }
+    .card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 6px; flex-wrap: wrap; }
+    .voice-title { font-size: 16px; font-weight: 700; color: var(--text); }
+    .voice-num { color: var(--gold); margin-right: 4px; }
+    .voice-meta { font-size: 12px; color: var(--muted); }
+    .voice-desc { margin: 0 0 12px; font-size: 13px; color: var(--muted); }
+    .video-wrap { display: flex; justify-content: center; margin: 10px 0 14px; }
+    video { max-height: 70vh; width: auto; max-width: 100%; border-radius: 12px; background: #000; }
+    .voice-box {
+      margin: 10px 0 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(13, 15, 20, 0.72);
+      border: 1px solid var(--border);
+      text-align: left;
+    }
+    .voice-box-lbl { font-size: 12px; color: var(--gold); margin-bottom: 6px; }
+    audio { width: 100%; height: 42px; display: block; color-scheme: dark; }
+    .beats {
+      margin: 10px 0 12px;
+      padding-left: 18px;
+      text-align: left;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .beats li { margin-bottom: 4px; }
+    .card-foot { margin-top: 10px; display: flex; justify-content: flex-end; }
+    .ext-link { font-size: 13px; color: var(--gold); text-decoration: none; padding: 4px 2px; }
+    .ext-link:hover, .ext-link:focus-visible { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Walkirya — Канал гайдов и разборов</h1>
+      <p class="subtitle">Обучающие гайды и разборы механик Interlude 1:1 (Walkirya x9). Чистый голос #A RU Nikolay (eleven_v4, 1.0x), идеальные ударения и сленг L2, 100% новый живой 60 FPS геймплей под каждое слово.</p>
+      <p class="nav-note">Отдельная витрина гайдов (<a href="../">перейти на основную витрину</a>)</p>
+    </header>
+
+    <section aria-label="Гайды Walkirya x9">
+      <h2>Пилоты и эталонные выпуски</h2>
+      <div class="list">
+        <article class="card video-card featured">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">ГАЙД #1</span> Старт на Walkirya x9 без автобоя: 4 ошибки до 40-го</div>
+            <div class="voice-meta">1080×1920 · 60 fps · 48.39 сек · -15.2 LUFS · #A RU Nikolay (eleven_v4 · 1.0x)</div>
+          </div>
+          <p class="voice-desc">Почему игроки сидят без адены и сосок — с 100% новым 60 FPS геймплеем (EG, Ruins of Despair, Dion, Catacombs, Hunters, Olympiad, Aden) и чистыми ударениями.</p>
+          <div class="video-wrap">
+            <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/a21538fb32d0cefafaeb164b"></video>
+          </div>
+          <div class="voice-box"><div class="voice-box-lbl">Чистая озвучка (#A RU Nikolay · eleven_v4 · 1.0x) — проверка ударений и сленга:</div><audio controls preload="metadata" src="audio/guide_01_voice_a_v4.mp3"></audio></div>
+          <ul class="beats">
+            <li>0.0–7.4с (Хук): Execution Grounds — бой в топ D-грейде (Brigandine + Elven Long Sword) под авто-сосками</li>
+            <li>7.4–15.6с (Ошибка 1): Ruins of Despair — соски и топ D-грейд вместо лишних пух в магазине</li>
+            <li>15.6–24.6с (Ошибка 2): Town of Dion — живая серия бафов (Alt+B баффера нет, открыто 2 окна с нуля)</li>
+            <li>24.6–33.0с (Ошибка 3): Catacomb of the Branded + Hunters Village — Spoil/Sweeper в катах и рынок кристаллов/адены</li>
+            <li>33.0–41.3с (Ошибка 4): Olympiad Grassy Arena — активный ЛС-баф + смена Arcana Mace на Draconic Bow без слёта бафа</li>
+            <li>41.3–48.4с (Финал CTA): Площадь Адена — геройская аура, Walkirya x9 (Windows &amp; Mac), промокод WALKIRYA</li>
+          </ul>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/a21538fb32d0cefafaeb164b" target="_blank" rel="noopener noreferrer">Открыть MP4 напрямую</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const players = Array.from(document.querySelectorAll('audio, video'));
+      const cards = Array.from(document.querySelectorAll('.card'));
+      players.forEach((player) => {
+        player.addEventListener('play', () => {
+          players.forEach((other) => {
+            if (other !== player && !other.paused) other.pause();
+          });
+          cards.forEach((c) => c.classList.remove('active'));
+          const card = player.closest('.card');
+          if (card) card.classList.add('active');
+        });
+        const clearIfPaused = () => {
+          const card = player.closest('.card');
+          if (card && player.paused) card.classList.remove('active');
+        };
+        player.addEventListener('pause', clearIfPaused);
+        player.addEventListener('ended', clearIfPaused);
+      });
+    })();
+  </script>
+</body>
+</html>

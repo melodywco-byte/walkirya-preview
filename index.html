@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Walkirya — Выбор голоса</title>
+  <style>
+    :root {
+      --bg: #0d0f14;
+      --card: #171b24;
+      --border: #252b38;
+      --gold: #e8c468;
+      --text: #eef1f7;
+      --muted: #98a2b3;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 20px 14px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .card.active {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px rgba(232, 196, 104, 0.25);
+    }
+    .card-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+    .voice-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .voice-num {
+      color: var(--gold);
+      margin-right: 4px;
+    }
+    .voice-meta {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .voice-desc {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    audio {
+      width: 100%;
+      height: 44px;
+      display: block;
+      color-scheme: dark;
+    }
+    .card-foot {
+      margin-top: 10px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .ext-link {
+      font-size: 13px;
+      color: var(--gold);
+      text-decoration: none;
+      padding: 4px 2px;
+    }
+    .ext-link:hover,
+    .ext-link:focus-visible {
+      text-decoration: underline;
+    }
+    .video-card {
+      text-align: center;
+    }
+    .video-wrap {
+      display: flex;
+      justify-content: center;
+      margin: 10px 0 12px;
+    }
+    video {
+      max-height: 70vh;
+      width: auto;
+      max-width: 100%;
+      border-radius: 12px;
+      background: #000;
+    }
+    .video-card .card-foot {
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Walkirya — Выбор голоса</h1>
+      <p class="subtitle">5 вариантов озвучки (1.0x, без ускорения, -14 LUFS). При запуске нового плеера остальные ставятся на паузу.</p>
+    </header>
+
+    <section aria-label="Варианты голоса">
+      <h2>5 вариантов голоса</h2>
+      <div class="list">
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#1</span> RU Artem</div>
+            <div class="voice-meta">eleven_v4 · 20.7 сек</div>
+          </div>
+          <p class="voice-desc">Свой парень 30+, разговорный без пафоса</p>
+          <audio controls preload="metadata" src="audio/voice_1.mp3"></audio>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/e4fdeafa1e42187f9e78e585" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#2</span> RU Denis</div>
+            <div class="voice-meta">eleven_v4 · 18.9 сек</div>
+          </div>
+          <p class="voice-desc">Московский акцент, живой рассказчик</p>
+          <audio controls preload="metadata" src="audio/voice_2.mp3"></audio>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/cbd7b36638a9066f532891e7" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#3</span> RU Dmitry</div>
+            <div class="voice-meta">eleven_v4 · 18.9 сек</div>
+          </div>
+          <p class="voice-desc">Бодрый молодой блогер под Shorts/Reels</p>
+          <audio controls preload="metadata" src="audio/voice_3.mp3"></audio>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/91dd1b6e81e28569ccb1c4e7" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#4</span> RU Alexandr</div>
+            <div class="voice-meta">eleven_v4 · 20.5 сек</div>
+          </div>
+          <p class="voice-desc">Глубокий, харизматичный (TV / гейминг)</p>
+          <audio controls preload="metadata" src="audio/voice_4.mp3"></audio>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/22ca892c0cea383cd8cc770d" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="voice-title"><span class="voice-num">#5</span> RU Prince Nur</div>
+            <div class="voice-meta">eleven_v3 · 16.9 сек</div>
+          </div>
+          <p class="voice-desc">Уверенный современный рассказчик</p>
+          <audio controls preload="metadata" src="audio/voice_5.mp3"></audio>
+          <div class="card-foot">
+            <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/b118952fe60d74309ccc3bf4" target="_blank" rel="noopener noreferrer">Открыть MP4</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-label="Пилот #1 v2">
+      <h2>Пилот #1 v2 (Гибрид — текущий черновик)</h2>
+      <article class="card video-card">
+        <div class="video-wrap">
+          <video controls playsinline preload="metadata" src="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/3055c75c42b5d43ef3cef981"></video>
+        </div>
+        <div class="card-foot">
+          <a class="ext-link" href="https://data.postforme.dev/storage/v1/object/public/post-media/proj_9EjCu7Bk56JJNGV8y82j/3055c75c42b5d43ef3cef981" target="_blank" rel="noopener noreferrer">Открыть видео напрямую</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const players = Array.from(document.querySelectorAll('audio, video'));
+      const cards = Array.from(document.querySelectorAll('.card'));
+
+      players.forEach((player) => {
+        player.addEventListener('play', () => {
+          players.forEach((other) => {
+            if (other !== player && !other.paused) {
+              other.pause();
+            }
+          });
+          cards.forEach((c) => c.classList.remove('active'));
+          const card = player.closest('.card');
+          if (card) card.classList.add('active');
+        });
+
+        const clearIfPaused = () => {
+          const card = player.closest('.card');
+          if (card && player.paused) {
+            card.classList.remove('active');
+          }
+        };
+        player.addEventListener('pause', clearIfPaused);
+        player.addEventListener('ended', clearIfPaused);
+      });
+    })();
+  </script>
+</body>
+</html>

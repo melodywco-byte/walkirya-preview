@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>@dad_l2w — Оформление аккаунтов (Аватарки, Баннер, Био)</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #131722;
+      --card2: #191f2e;
+      --border: rgba(245, 197, 24, 0.25);
+      --gold: #f5c518;
+      --text: #eef1f7;
+      --muted: #98a2b3;
+      --ok: #4ade80;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 14px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: var(--gold);
+    }
+    .lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .nav-back {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 16px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: var(--gold);
+    }
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+    .media-card {
+      background: var(--card2);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .media-card img {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+      object-fit: cover;
+      background: #090b10;
+    }
+    .media-card.avatar img { aspect-ratio: 1 / 1; }
+    .media-card.banner img { aspect-ratio: 16 / 9; }
+    .media-title {
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .media-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: -6px;
+    }
+    .btn-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--gold);
+      color: #111318;
+      border: none;
+      border-radius: 9px;
+      padding: 8px 13px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn.secondary {
+      background: rgba(255,255,255,0.09);
+      color: var(--text);
+    }
+    .field {
+      background: var(--card2);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    .field:last-child { margin-bottom: 0; }
+    .field-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .field-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .copy-btn {
+      background: rgba(245, 197, 24, 0.16);
+      color: var(--gold);
+      border: 1px solid rgba(245, 197, 24, 0.45);
+      border-radius: 8px;
+      padding: 5px 11px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .copy-btn.copied {
+      background: rgba(74, 222, 128, 0.18);
+      color: var(--ok);
+      border-color: rgba(74, 222, 128, 0.55);
+    }
+    pre {
+      margin: 0;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th, td {
+      text-align: left;
+      padding: 8px 6px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    th { color: var(--muted); font-weight: 600; }
+    .tag-last {
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="nav-back" href="../">← К витрине роликов</a>
+    <h1>@dad_l2w — Оформление аккаунтов</h1>
+    <p class="lead">Аватарки, баннер YouTube, готовые тексты в один тап и расписание публикаций.</p>
+
+    <section>
+      <h2>1. Аватарки и баннер</h2>
+      <div class="media-grid">
+        <div class="media-card avatar">
+          <img src="./avatar_dwarf_3am.png" alt="Аватар #1 — гном с молотом и кофе">
+          <div class="media-title">Аватар #1 (рекомендую на все 3 площадки)</div>
+          <div class="media-sub">Гном с молотом и кофе · крупный план</div>
+          <div class="btn-row">
+            <a class="btn" href="./avatar_dwarf_3am.png" download="avatar_dwarf_3am.png">Скачать</a>
+            <a class="btn secondary" href="./avatar_dwarf_3am.png" target="_blank" rel="noopener">Открыть</a>
+          </div>
+        </div>
+        <div class="media-card avatar">
+          <img src="./avatar_dwarf_bastion.png" alt="Аватар #2 — гном на бастионе">
+          <div class="media-title">Аватар #2 (запасной вариант)</div>
+          <div class="media-sub">Гном на ночном бастионе под звёздами</div>
+          <div class="btn-row">
+            <a class="btn" href="./avatar_dwarf_bastion.png" download="avatar_dwarf_bastion.png">Скачать</a>
+            <a class="btn secondary" href="./avatar_dwarf_bastion.png" target="_blank" rel="noopener">Открыть</a>
+          </div>
+        </div>
+      </div>
+      <div class="media-card banner" style="margin-top:14px;">
+        <img src="./banner_youtube_dwarf.png" alt="Баннер для YouTube">
+        <div class="media-title">Баннер (шапка) для YouTube</div>
+        <div class="media-sub">Широкий формат 16:9 с безопасной зоной по центру</div>
+        <div class="btn-row">
+          <a class="btn" href="./banner_youtube_dwarf.png" download="banner_youtube_dwarf.png">Скачать баннер</a>
+          <a class="btn secondary" href="./banner_youtube_dwarf.png" target="_blank" rel="noopener">Открыть</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Instagram (@dad_l2w)</h2>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Имя профиля</span>
+          <button class="copy-btn" data-copy="ig-name">Копировать</button>
+        </div>
+        <pre id="ig-name">Отец Lineage 2 | Юмор и L2</pre>
+      </div>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Био (143 / 150 символов)</span>
+          <button class="copy-btn" data-copy="ig-bio">Копировать</button>
+        </div>
+        <pre id="ig-bio">Дневник взрослого гнома в Lineage 2 🍺
+Точка на +4, ночной Баюм и боль за соски.
+Залетаю на Walkirya x9 (без автобоя)
+Промокод: .promo WALKIRYA</pre>
+      </div>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Поле «Сайт» в настройках профиля</span>
+          <button class="copy-btn" data-copy="ig-site">Копировать</button>
+        </div>
+        <pre id="ig-site">https://walkirya.org</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. TikTok (Кто-то из Lineage 2)</h2>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Имя</span>
+          <button class="copy-btn" data-copy="tt-name">Копировать</button>
+        </div>
+        <pre id="tt-name">Кто-то из Lineage 2</pre>
+      </div>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Био (73 / 80 символов)</span>
+          <button class="copy-btn" data-copy="tt-bio">Копировать</button>
+        </div>
+        <pre id="tt-bio">Взрослый гном в L2 • Ночные рейды и юмор 🍺
+Walkirya x9 • .promo WALKIRYA</pre>
+      </div>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Поле «Веб-сайт» (если открыто)</span>
+          <button class="copy-btn" data-copy="tt-site">Копировать</button>
+        </div>
+        <pre id="tt-site">https://walkirya.org</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. YouTube (Отец Lineage2 | Walkirya Classic x9)</h2>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Название канала</span>
+          <button class="copy-btn" data-copy="yt-name">Копировать</button>
+        </div>
+        <pre id="yt-name">Отец Lineage2 | Walkirya Classic x9</pre>
+      </div>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Описание («О канале»)</span>
+          <button class="copy-btn" data-copy="yt-desc">Копировать</button>
+        </div>
+        <pre id="yt-desc">Жизненные истории взрослого игрока в Lineage 2 Classic / Interlude без лишнего пафоса.
+
+Что происходит каждый вечер после работы:
+— «последний тык на +4» и слёзы в кристаллы
+— переводчик с языка КЛа в 3 часа ночи
+— дипломатия с женой на кухне ради респа Баюма
+— суровая экономика гнома с 100КК в сумке
+
+Сервер: Walkirya x9 — честный Interlude 1:1 без автобоя, ботов и вайпов (Windows и Mac).
+Бонус на старте для новичков: введи в чате .promo WALKIRYA</pre>
+      </div>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Блок «Ссылки» в настройках канала</span>
+          <button class="copy-btn" data-copy="yt-link">Копировать</button>
+        </div>
+        <pre id="yt-link">Начать играть на Walkirya x9 — https://walkirya.org</pre>
+      </div>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Ключевые слова канала</span>
+          <button class="copy-btn" data-copy="yt-tags">Копировать</button>
+        </div>
+        <pre id="yt-tags">lineage 2, l2, интерлюд, interlude, линейдж 2, walkirya, ла2, мморпг, юмор l2, баюм, олимпиада l2</pre>
+      </div>
+      <div class="field">
+        <div class="field-head">
+          <span class="field-label">Закреплённый комментарий под Shorts (без ссылок)</span>
+          <button class="copy-btn" data-copy="yt-pin">Копировать</button>
+        </div>
+        <pre id="yt-pin">Сервер из ролика: Walkirya x9 (Interlude без автобоя на Windows и Mac). Введи в чате .promo WALKIRYA для старта!</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Очередь публикаций в Mellow (без ссылок в постах)</h2>
+      <table>
+        <thead>
+          <tr><th>Время</th><th>Ролик</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Сегодня, 11 дек · <strong>19:43</strong></td><td>5 стадий мужика, когда пуха сломалась на +4</td></tr>
+          <tr><td>Сегодня, 11 дек · <strong>22:43</strong></td><td>Переводчик с языка КЛа в 3 часа ночи</td></tr>
+          <tr><td>Ночь на 12 дек · <strong>01:43</strong></td><td>Отчёт жене в 2:40 ночи, почему ты не спишь</td></tr>
+          <tr><td>Утро 12 дек · <strong>04:43</strong></td><td>Олимпиада в L2: ожидание против реальности</td></tr>
+          <tr><td>Утро 12 дек · <strong>07:43</strong></td><td>Как начинается война за спот в катах</td></tr>
+          <tr><td>Утро 12 дек · <strong>10:43</strong> <span class="tag-last">(последний)</span></td><td>Почему каждый гном в Линейке — олигарх</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <script>
+    document.querySelectorAll(".copy-btn").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const el = document.getElementById(btn.dataset.copy);
+        if (!el) return;
+        const text = el.textContent;
+        let ok = false;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(text);
+            ok = true;
+          } catch (_) {}
+        }
+        if (!ok) {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          try { ok = document.execCommand("copy"); } catch (_) {}
+          document.body.removeChild(ta);
+        }
+        if (ok) {
+          const prev = btn.textContent;
+          btn.textContent = "Скопировано";
+          btn.classList.add("copied");
+          setTimeout(() => {
+            btn.textContent = prev;
+            btn.classList.remove("copied");
+          }, 1600);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
